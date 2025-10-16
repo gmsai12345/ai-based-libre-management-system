@@ -235,9 +235,5 @@ const resendOtpCode = async (req, res) => {
 
 module.exports = {
   postUserSignup,
-  verifyEmail,
-  resendOtpCode,
-  sendEmail,
-  generateOtp,
-  maskEmail,
+ 
 }

@@ -1,4 +1,4 @@
-const navbarTitle = 'Library Management System'
+const navbarTitle = 'VIT AI BASED Library Management System'
 
 const navbarImage = `/book-min.png`
 
